@@ -50,4 +50,4 @@ _Note: Some of these are vague and the list may change_
 
 ## Login
 
-This table keeps track of a user's login information and their session key.
+This table keeps track of a user's login information not including their email or password.

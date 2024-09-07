@@ -48,3 +48,6 @@ At the time this was written the job types were:
 
 _Note: Some of these are vague and the list may change_
 
+## Login
+
+This table keeps track of a user's login information and their session key.
